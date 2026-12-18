@@ -10,6 +10,4 @@
 
 <img src="idcard.svg" alt="$ cat ~/id" width="100%"/>
 
-<br/>
-
 <img src="build.svg" alt="Let's build together" width="100%"/>
