@@ -1,84 +1,42 @@
-# Hey, I'm Blessly 👋
+## Profile
 
-### Computer Science Student · Aspiring Software Engineer · Developer
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=amblessly"><img src="https://www.gitskins.com/api/section/hero?username=amblessly&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F251486973%3Fu%3Dd6aad03956842c31bf256d3afb7f82444cbbd2c3%26v%3D4" alt="amblessly hero visual" /></a>
+</p>
 
-I enjoy turning ideas into practical software. I'm currently exploring software engineering, full-stack development, and building applications that solve real-world problems.
+**Blessly Chris Hanz T. Luison** · Frontend or full-stack engineer
 
-\<p align="center">
-&#x20; \<img src="[https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif](https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif)" alt="Developer banner" width="100%" />
-\</p>
+## Activity
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=amblessly&theme=zen" alt="amblessly contribution activity" />
+</p>
 
-## About Me
+## About
 
-- 🎓 First-year Computer Science student at Pamantasan ng Lungsod ng Muntinlupa.
-- 💻 Interested in software engineering and full-stack development.
-- 🚀 Building practical applications and exploring new technologies.
-- 🧠 Continuously strengthening my programming and problem-solving foundations.
-- 🌏 Based in Muntinlupa City, Philippines.
-- 🤝 Open to learning, collaboration, and meaningful projects.
+> Building useful things and learning in public.
 
-## Tech Stack
+- 📍 Based in **Muntinlupa City, Philippines**
+- 👥 **17** followers · **21** following
 
-### Programming Languages
+*Small, useful work over vague claims.*
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,cpp,python,js,ts](https://skillicons.dev/icons?i=java,cpp,python,js,ts)" alt="Java, C++, Python, JavaScript, TypeScript" />
-\</p>
+## Stack
 
-### Frontend Development
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) `Astro` ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap)" alt="React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap" />
-\</p>
+## Signals
 
-### Backend Development
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=amblessly&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F251486973%3Fu%3Dd6aad03956842c31bf256d3afb7f82444cbbd2c3%26v%3D4" alt="amblessly stats visual" />
+</p>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" alt="Node.js and Express.js" />
-\</p>
+**repos:** 10 · **stars:** 1 · **contributions:** 684 · **followers:** 17
 
-### Databases
+## Projects
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite](https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite)" alt="MySQL, PostgreSQL, MongoDB, Redis, SQLite" />
-\</p>
+- **[amblessly](https://github.com/amblessly/amblessly)** — Featured public work · ⭐ 0
+- **[photobooth](https://github.com/amblessly/photobooth)** — Featured public work · ⭐ 0
+- **[schedly](https://github.com/amblessly/schedly)** — Featured public work · ⭐ 0
 
-### Tools & Development Environment
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,vercel](https://skillicons.dev/icons?i=git,github,vscode,linux,vercel)" alt="Git, GitHub, VS Code, Linux, Vercel" />
-\</p>
-
-## GitHub Statistics
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=amblessly&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=amblessly\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" alt="Blessly's GitHub Statistics" height="180" />
-&#x20; \<img src="[https://github-readme-streak-stats.demolab.com/?user=amblessly&theme=github-dark-blue&hide_border=true](https://github-readme-streak-stats.demolab.com/?user=amblessly\&theme=github-dark-blue\&hide_border=true)" alt="Blessly's GitHub Streak" height="180" />
-\</p>
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=amblessly&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=amblessly\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Most Used Programming Languages" height="180" /> \</p>
-
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=amblessly&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=amblessly\&theme=github-compact\&hide_border=true)" alt="GitHub Contribution Activity" width="100%" /> \</p>
-
-## Connect With Me
-
-\<p>
-&#x20; \<a href="[https://github.com/amblessly](https://github.com/amblessly)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/blessly-chris-hanz-t-l-625119415/](https://www.linkedin.com/in/blessly-chris-hanz-t-l-625119415/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-\</p>
-
----
-
-\<p align="center">
-&#x20; \<i>Learning, building, and improving — one project at a time.\</i>
-\</p>
-
-\<p align="center">
-&#x20; \<sub>© Blessly Chris Hanz T. Luison\</sub>
-\</p>
+<p align="center"><sub>Blessly Chris Hanz T. Luison · <a href="https://www.gitskins.com/readme-generator?template=community-minimalissia-k453">Minimalissia</a> template by <a href="https://www.gitskins.com/creators/canvabouys">@canvabouys</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=amblessly">GitSkins</a></sub></p>
