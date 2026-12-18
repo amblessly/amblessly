@@ -8,8 +8,6 @@
 
 </div>
 
-### `$ cat ~/id`
-
 <img src="idcard.svg" alt="$ cat ~/id" width="100%"/>
 
 <br/>
